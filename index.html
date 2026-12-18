@@ -70,7 +70,7 @@
   }
 
   .wrap {
-    max-width: 980px;
+    max-width: 520px;
     margin: 0 auto;
     padding: 8px 16px 24px;
   }
@@ -118,18 +118,11 @@
     line-height: 1.35;
   }
 
-  /* Layout grid */
+  /* Layout grid: single-column app feel across mobile and desktop */
   .grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 16px;
-  }
-
-  @media (min-width: 820px) {
-    .grid {
-      grid-template-columns: 360px 1fr;
-      align-items: start;
-    }
   }
 
   .card {
